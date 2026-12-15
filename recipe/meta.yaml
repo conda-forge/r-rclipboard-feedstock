@@ -3,7 +3,7 @@
 
 package:
   name: r-rclipboard
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 023153f184db1ecf379301fc3da5fe827a4ee76b1b95daa007aff5127719b2a1
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
